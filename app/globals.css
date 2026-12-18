@@ -49,9 +49,14 @@ canvas{
   background-color: #ca1111;
 }
 .grid{
+  width:80%;
+  display: flex;
   margin: 2px;
+  flex-wrap:wrap;
 }
 .productItem{
+  margin:10px;
+  width:300px;
   border:#751414 solid 2px;
 }
 .aboutPage{

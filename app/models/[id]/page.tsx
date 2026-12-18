@@ -85,7 +85,7 @@ export function ModelDetailPage() {
   }
 
   return (
-    <div className="model-detail">
+    <div className="model-detail bg-zinc-50 dark:bg-red">
     <div className="model-viewer">
         <h2>{model.name}</h2>
         <Canvas>

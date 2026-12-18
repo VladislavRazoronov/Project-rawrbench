@@ -6,7 +6,7 @@ const Navbar = () => {
     return (
         <div>
             <div className='flex topbnr'>
-                <Image className="dark:invert"
+                <Image 
                 src="/rawrbench.svg"
                 alt="Rawrbench logo"
                 width={150}

@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export default async function misc() {
     return (
-        <main>
+        <main className="bg-zinc-50 dark:bg-red">
             <div>
                 <h2>Drawings and other</h2>
                 <div>

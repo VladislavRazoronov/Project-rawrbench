@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #030f53;
+  --background: #32385a;
   --foreground: #000000;
 }
 
@@ -49,4 +49,10 @@ canvas{
 }
 .productItem{
   border:#751414 solid 2px;
+}
+.aboutPage{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
 }

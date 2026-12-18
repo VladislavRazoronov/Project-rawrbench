@@ -37,6 +37,10 @@ canvas{
   height:100%;
   background-color: white;
 }
+.navbar{
+  margin:10px;
+  border:#751414 solid 4px;
+}
 .navbarBrand{
   margin: 2px;
   border:#000000 solid 2px;

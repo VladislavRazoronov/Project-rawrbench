@@ -1,6 +1,6 @@
-export default async function About() {
+export default async function Comms() {
     return(
-        <main className="bg-zinc-50 dark:bg-red">
+        <main className="bg-zinc-50 dark:bg-blue">
             <div>
                 <h2>Commissions</h2>
                 <p>If you could not find the avatar you liked, you can

@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default async function About() {
     return(
-        <main className="aboutPage bg-zinc-50 dark:bg-red">
+        <main className="aboutPage bg-zinc-50 dark:bg-blue">
             <h2>About us</h2>
             <Image
             src="/me.jpg"

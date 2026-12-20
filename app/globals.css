@@ -25,43 +25,68 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
+main{
+  display:flex;
+  min-height: 100vh;
+  justify-content: center;
+  flex-direction: column;
+}
+
 canvas{
   height:250px;
   width:250px;
   border:black solid 1px;
 }
+
+button{
+  background-color: gray;
+  border: black solid 1px;
+}
+
 .model-viewer{
   width:500px;
 }
+
 .model-detail{
   height:100%;
   background-color: white;
+  display:inline-block;
 }
+
 .navbar{
   margin:10px;
   border:#751414 solid 4px;
 }
+
 .navbarBrand{
   margin: 2px;
   border:#000000 solid 2px;
 }
+
 .topbnr{
   background-color: #ca1111;
 }
+
 .grid{
   width:80%;
   display: flex;
   margin: 2px;
   flex-wrap:wrap;
 }
+
 .productItem{
   margin:10px;
   width:300px;
   border:#751414 solid 2px;
 }
+
 .aboutPage{
   display:flex;
   justify-content: center;
   align-items: center;
   flex-direction: column;
+}
+
+.removeBtn{
+  font: 70px bold; 
 }

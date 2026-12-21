@@ -1,6 +1,7 @@
 'use client'
 import Image from "next/image";
 import { useCartStore } from "../context/cartContext";
+import { redirect } from "next/navigation";
 
 
 export default function Cart() {
@@ -38,7 +39,7 @@ export default function Cart() {
         </div>
         <div>
           <h3>Total price: {totalPrice}UAH</h3>
-          <button>Confirm purchase</button>
+          <button onClick={()=>{redirect("/payment")}}>Confirm purchase</button>
         </div>
       </main>
     )

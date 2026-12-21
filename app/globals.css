@@ -43,6 +43,10 @@ button{
   border: black solid 1px;
 }
 
+form{
+  padding:2%
+}
+
 .model-viewer{
   width:500px;
 }
@@ -89,4 +93,8 @@ button{
 
 .removeBtn{
   font: 70px bold; 
+}
+
+#submit{
+  border:black solid 2px
 }
